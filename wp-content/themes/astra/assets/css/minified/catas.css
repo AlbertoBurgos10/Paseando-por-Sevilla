@@ -1,0 +1,95 @@
+/*Para Catas*/
+
+/* ======================================================
+   SINGLE CATA
+   Extiende estructura ps- existente
+====================================================== */
+
+.ps-single--cata .ps-hero__badge {
+    background: linear-gradient(135deg, #6d0f1f, #a61c3c);
+    color: #fff;
+}
+
+/* HERO overlay más cálido */
+.ps-single--cata .ps-hero__media {
+    position: relative;
+}
+
+.ps-single--cata .ps-hero__media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,0.45) 0%,
+        rgba(0,0,0,0.55) 100%
+    );
+}
+
+/* Título más elegante */
+.ps-single--cata .ps-title {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Pills estilo vino */
+.ps-single--cata .ps-pill {
+    background: #f4e9ec;
+    color: #6d0f1f;
+    border: 1px solid rgba(109, 15, 31, 0.2);
+}
+
+/* Precio destacado */
+.ps-single--cata .ps-meta__row dd {
+    font-weight: 600;
+}
+
+.ps-single--cata .ps-meta__row:nth-child(2) dd {
+    color: #a61c3c;
+    font-size: 1.2rem;
+}
+
+/* Tarjeta lateral más elegante */
+.ps-single--cata .ps-card--aside {
+    border-top: 4px solid #6d0f1f;
+}
+
+/* Botón principal en tono burdeos */
+.ps-single--cata .ps-btn--primary {
+    background: #6d0f1f;
+    border-color: #6d0f1f;
+}
+
+.ps-single--cata .ps-btn--primary:hover {
+    background: #a61c3c;
+    border-color: #a61c3c;
+}
+
+/* CTA box */
+.ps-single--cata .ps-cta {
+    margin-top: 25px;
+    padding: 20px;
+    background: #faf5f6;
+    border-radius: 10px;
+    border: 1px solid rgba(109, 15, 31, 0.15);
+}
+
+/* Microtexto */
+.ps-single--cata .ps-micro {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+/* Responsive refinado */
+@media (max-width: 768px) {
+
+    .ps-single--cata .ps-title {
+        font-size: 1.8rem;
+    }
+
+    .ps-single--cata .ps-pill {
+        font-size: 0.9rem;
+        padding: 6px 10px;
+    }
+
+}
